@@ -1,0 +1,127 @@
+@font-face {
+  font-family: 'bebas-neue';
+  src: url("../font/Bebas-Regular.ttf");
+}
+
+@font-face{
+  font-family: 'roboto-condensed';
+  src: url("../font/Roboto-Condensed.ttf");
+}
+
+body{
+  color: #333;
+  background-color: #f7f7f7;
+  margin: 0;
+  padding-bottom: 80px;
+  font-family: sans-serif;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  border-top: 1px solid #e0e0e0;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+  z-index: 1000;
+}
+
+.menu-inferior {
+  display: flex;
+  justify-content: space-evenly;
+  list-style-type: none;
+  margin: 0;
+  padding: 8px 0;
+}
+
+.menu-inferior a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #717171;
+  font-size: 12px;
+  gap: 4px;
+}
+
+.menu-inferior img {
+  width: 24px;
+  height: 24px;
+}
+/*--------------------------------------*/
+main { 
+  position: relative;
+}
+
+h1 {
+  color: black;
+  font-family: bebas-neue;
+}
+
+/* Centralizado: bloco superior decorativo usado em várias páginas */
+.retangulo {
+  position: relative;
+  overflow: visible;
+}
+
+/* Pseudo-elemento decorativo: ocupa a área superior como retângulo */
+.retangulo::before {
+  content: "";
+  position: fixed;
+  top: -150px;
+  left: -10vw;
+  right: -10vw;
+  height: 220px;
+  background: #e7e7e7;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+  z-index: 4;
+}
+
+.retangulo h1 {
+  position: fixed;
+  color: black;
+  font-family: roboto-condensed;
+  left: 50%;
+  top: 24px;
+  transform: translateX(-50%);
+  font-size: 25px;
+  text-align: center;
+  margin: 0;
+  z-index: 4;
+}
+
+/* Parágrafo padrão usado nas páginas de produtos/lista */
+.ajustavel-global p {
+  color: black;
+  font-family: roboto-condensed;
+  margin: 0;
+  padding: 70px 12px;
+}
+
+/* Estilos compartilhados para a lista de compras (usada em lista.html) */
+#shopping-list { list-style: none; padding: 0; margin: 0; }
+#shopping-list li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-bottom: 1px solid #eee; }
+#shopping-list .item-left { display: flex; flex-direction: column; align-items: center; gap: 8px; width: 68px; }
+#shopping-list img { width: 48px; height: 48px; object-fit: cover; border-radius: 4px; }
+#shopping-list .remove { margin: 0; background: transparent; border: none; color: #E81123; cursor: pointer; font-size: 0.9rem; }
+#shopping-list .item-main { display: flex; flex-direction: column; gap: 6px; }
+#shopping-list .item-price { color: #333; font-weight: 600; font-size: 0.95rem; }
+#shopping-list .item-subtotal { margin-left: auto; font-weight: 700; }
+
+#shopping-section { padding: 12px; }
+
+.total-box {
+  margin-top: 12px;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+.total-box #shopping-total-amount { font-size: 1.05rem; color: #111; } 

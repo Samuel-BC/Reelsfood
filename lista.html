@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Busca - Reelsfood.com</title>
+  <link rel="stylesheet" href="css/global.css">
+</head>
+<body>
+  <div id="menu-placeholder"></div>
+  <main style="height: 580px; padding: 20px;">
+    <div class="retangulo">
+      <h1>Lista</h1>
+    </div>
+    <div class="ajustavel-global">
+      <p>Aqui você poderá adicionar produtos a sua lista de compras e consultar antes de sair para o mercado.</p>
+    </div>
+    <!-- Shopping section: contém o botão limpar, a lista (renderizada pelo JS) e o total calculado -->
+    <section id="shopping-section">
+      <button id="clear-list" aria-label="Limpar lista">Limpar lista</button>
+      <ul id="shopping-list"></ul>
+      <div id="shopping-total" class="total-box">Total: <span id="shopping-total-amount">R$ 0,00</span></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

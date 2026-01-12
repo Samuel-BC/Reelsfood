@@ -1,0 +1,16 @@
+/* Estilos específicos para a página de promoções */
+
+/* Panfleto: anula regras de .image-card e centraliza a imagem da promoção */
+#panfleto { display: flex; justify-content: center; padding: 12px 0; }
+
+#panfleto img, .promo-img {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+@media (max-width: 35px) {
+  #panfleto img, .promo-img { width: 180px; }
+}

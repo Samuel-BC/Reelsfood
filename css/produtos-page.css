@@ -1,0 +1,97 @@
+/* Estilos específicos para a página produtos.html */
+
+/* Estilos para os retângulos de imagem */
+.image-container {
+  position: relative;
+  padding-top: 70px;
+  height: 300px;
+}
+
+.image-card {
+  position: absolute;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 110px;
+  height: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-card img {
+  display: block;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* botão para adicionar à lista */
+.add-to-list {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  background: #E81123;
+  color: #fff;
+  border: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  z-index: 3;
+}
+.add-to-list:active { transform: translateY(1px); }
+.add-to-list[disabled] { opacity: 0.6; cursor: default; }
+
+/* Estilos para o produto */
+#arroz {
+  background-color: rgb(204, 204, 204);
+  top: 150px;
+  left: 16px;
+  width: 350px;
+  height: 250px;
+  display: block;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+}
+
+#arroz img {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+#feijao {
+  background-color: rgb(204, 204, 204);
+  top: 420px;
+  left: 16px;
+  width: 350px;
+  height: 250px;
+  display: block;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+}
+
+#feijao img {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  object-fit: cover;
+}
+
+#ovos {
+  background-color: rgb(204, 204, 204);
+  top: 690px;
+  left: 16px;
+  width: 350px;
+  height: 250px;
+  display: block;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.05);
+}
+
+#ovos img {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  object-fit: cover;
+}

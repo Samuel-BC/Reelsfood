@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reelsfood.com</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/index-page.css">
+</head>
+<body>
+  <!-- Placeholder para o menu ser inserido pelo JavaScript -->
+  <div id="menu-placeholder"></div>
+  <main style="height: 580px; padding: 20px;">
+    <h1>REELSFOOD</h1>
+    <p class="ajustavel"> Os melhores preços da cidade.</p>
+    <p class="ajustavel2">  Lojas da sua região</p>
+    <p class="ajustavel3">  Promoções</p>
+    <p class="ajustavel4">  Receitas</p>
+    <!-- Container para os retângulos de imagem -->
+    <div class="image-container">
+      <div class="image-card" id="mercado-1">
+        <img src="img/bigboximg.png" alt="Imagem do Mercado 1">
+      </div>
+      <div class="image-card" id="mercado-2">
+        <img src="img/diaadiaimg.png" alt="Imagem do Mercado 2">
+      </div>
+      <div class="image-card" id="mercado-3">
+        <img src="img/atacadaoimg.png" alt="Imagem do Mercado 3">
+      </div>
+      <!-- --------------------------- -->
+      <div class="image-card" id="botaopromocao">
+        <a href="promocoes.html">
+          <img src="img/botaopromocao.png" alt="Imagem promocao">
+        </a>
+      </div>
+      <div class="image-card" id="botaoreels">
+        <a href="reelsreceitas.html">
+          <img src="img/botaoreels.png" alt="imagem reels receitas">
+        </a>
+      </div>
+      <!-- --------------------------- -->
+      <div class="image-card" id="anuncio-1">
+        <div class="carousel-inner">
+          <div class="carousel-item">
+            <img src="img/anuncio1.png" alt="Anúncio 1">
+          </div>
+          <div class="carousel-item">
+            <img src="img/anuncio2.png" alt="Anúncio 2">
+          </div>
+          <div class="carousel-item">
+            <img src="img/anuncio3.png" alt="Anúncio 3">
+          </div>
+        </div>
+        <div class="carousel-indicators">
+          <div class="indicator active"></div>
+          <div class="indicator"></div>
+          <div class="indicator"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <!-- Chama o script que carrega o menu -->
+  <script src="app.js"></script>
+</body>
+</html>
